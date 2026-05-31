@@ -1,0 +1,199 @@
+:root {
+    --primary-color: #c5a059;
+    /* Elegant muted gold */
+    --bg-light: #fdfbf7;
+    /* Warm white/cream */
+    --text-dark: #2c3e50;
+    /* Deep slate */
+    --text-muted: #7f8c8d;
+    --glass-bg: rgba(255, 255, 255, 0.85);
+    --glass-border: rgba(197, 160, 89, 0.2);
+}
+
+body.premium-light-theme {
+    font-family: 'Outfit', sans-serif;
+    background: var(--bg-light);
+    color: var(--text-dark);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Glassmorphism Header */
+.glass-header {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--glass-border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+.text-gradient {
+    background: linear-gradient(to right, #c5a059, #b38b4d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.nav-hover {
+    color: var(--text-dark) !important;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    margin: 0 10px;
+    position: relative;
+}
+
+.nav-hover::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+.nav-hover:hover {
+    color: var(--primary-color) !important;
+}
+
+.nav-hover:hover::after {
+    width: 100%;
+}
+
+.main-container {
+    flex: 1;
+    padding-top: 2rem;
+}
+
+.glass-footer {
+    background: var(--glass-bg);
+    border-top: 1px solid var(--glass-border);
+    backdrop-filter: blur(10px);
+}
+
+.glass-footer a {
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+.glass-footer a:hover {
+    color: #b38b4d;
+}
+
+/* Custom Cards */
+.luxe-card {
+    background: #ffffff;
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: var(--text-dark);
+}
+
+.luxe-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(197, 160, 89, 0.15);
+}
+
+/* Buttons */
+.btn-premium {
+    background: linear-gradient(45deg, #c5a059, #e2c285);
+    color: #ffffff !important;
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(197, 160, 89, 0.3);
+}
+
+.btn-premium:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(197, 160, 89, 0.4);
+}
+
+/* Tables for Product Management */
+table.table {
+    color: var(--text-dark);
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.02);
+}
+
+table.table thead {
+    background: #fcf9f2;
+}
+
+table.table thead th {
+    border-bottom: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    font-weight: 600;
+    padding: 1rem;
+}
+
+table.table tbody tr {
+    transition: background 0.3s ease;
+}
+
+table.table tbody tr:hover {
+    background: #fdfbf7;
+}
+
+table.table tbody tr td {
+    color: var(--text-dark);
+    padding: 1rem;
+}
+
+table.table td {
+    border-color: #f1f1f1;
+    vertical-align: middle;
+}
+
+table.table td a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s;
+    font-weight: 500;
+}
+
+table.table td a:hover {
+    color: #b38b4d;
+    text-decoration: underline;
+}
+
+/* Forms */
+.form-control,
+.form-select {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: var(--text-dark);
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #ffffff;
+    border-color: var(--primary-color);
+    color: var(--text-dark);
+    box-shadow: 0 0 0 0.25rem rgba(197, 160, 89, 0.2);
+}
+
+.control-label {
+    color: var(--text-muted);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+/* Form container */
+.form-group {
+    margin-bottom: 1.5rem;
+}

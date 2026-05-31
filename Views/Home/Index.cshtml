@@ -1,0 +1,39 @@
+@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<div class="text-center mt-5">
+    <div class="luxe-card mx-auto" style="max-width: 800px; padding: 4rem 2rem;">
+        <h1 class="display-3 fw-bold mb-4" style="background: linear-gradient(to right, #fff, #cbd5e1); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Khám Phá Sự Sang Trọng</h1>
+        <p class="lead mb-5" style="color: #cbd5e1;">Chào mừng bạn đến với LUXE STORE. Trải nghiệm mua sắm đẳng cấp với những bộ sưu tập độc quyền dành riêng cho bạn.</p>
+        <div class="d-flex justify-content-center gap-4">
+            <a asp-controller="Product" asp-action="Index" class="btn btn-premium btn-lg px-5 rounded-pill text-decoration-none">
+                <i class="fa-solid fa-gem me-2"></i>Xem Sản Phẩm
+            </a>
+        </div>
+    </div>
+    
+    <div class="row mt-5 pt-5">
+        <div class="col-md-4 mb-4">
+            <div class="luxe-card text-center h-100">
+                <i class="fa-solid fa-crown fa-3x mb-3" style="color: #d4af37;"></i>
+                <h3 class="fw-semibold">Độc Quyền</h3>
+                <p style="color: #94a3b8;">Các sản phẩm phiên bản giới hạn từ những thương hiệu hàng đầu thế giới.</p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="luxe-card text-center h-100">
+                <i class="fa-solid fa-shield-halved fa-3x mb-3" style="color: #d4af37;"></i>
+                <h3 class="fw-semibold">Bảo Hành Dài Hạn</h3>
+                <p style="color: #94a3b8;">Cam kết chất lượng với chính sách bảo hành toàn cầu cho mọi sản phẩm.</p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="luxe-card text-center h-100">
+                <i class="fa-solid fa-truck-fast fa-3x mb-3" style="color: #d4af37;"></i>
+                <h3 class="fw-semibold">Giao Hàng VIP</h3>
+                <p style="color: #94a3b8;">Dịch vụ giao hàng tận nơi nhanh chóng, an toàn và hoàn toàn bảo mật.</p>
+            </div>
+        </div>
+    </div>
+</div>
